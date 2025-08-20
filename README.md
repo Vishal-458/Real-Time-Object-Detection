@@ -25,7 +25,7 @@ yolo_object_detection.py # Main script
 ## Installation  
 1. Clone this repository  
    ```bash
-   git clone https://github.com/your-username/yolo-object-detection.git
+   git clone https://github.com/Vishal-458/yolo-object-detection.git
    cd yolo-object-detection
 
 # Install dependencies
@@ -35,3 +35,15 @@ pip install opencv-python
 # Run the script:
 
 python yolo_object_detection.py
+
+
+### Download Pretrained Weights
+Download YOLOv3 weights from [here](https://pjreddie.com/media/files/yolov3.weights)  
+and place them inside the `data/` folder.
+
+## Run Locally
+
+1. Clone the repo:
+   ```bash
+   git clone https://github.com/Vishal-458/Real-time-object-detection.git
+   cd real-time-object-detection
